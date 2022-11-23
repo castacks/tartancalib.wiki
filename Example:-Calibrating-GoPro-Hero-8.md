@@ -7,14 +7,14 @@ Prerequisites:
 - Docker image for TartanCalib has been built. If not, please follow setup [instructions](https://github.com/castacks/tartancalib/wiki/Installation-Instructions#docker-preferred).
 
 ## Instructions
-1. Download both the GoPro Hero 8 bagfile [here](https://tartancalib.blob.core.windows.net/test-upload/gopro-6x6-sep12-500f.bag).
+1. Download the GoPro Hero 8 bagfile [here](https://tartancalib.blob.core.windows.net/test-upload/gopro-6x6-sep12-500f.bag).
 
 2. Create folder you plan to mount into Docker.
 ```
 FOLDER=~/tartancalib_data
 mkdir $FOLDER
 ```
-3. Move GoPro Hero 8 bagfile into the folder you plan to mount to Docker. For this example, we are using the 6x6 board 
+3. Move GoPro Hero 8 bagfile into the folder you plan to mount to Docker.
 Note: this assumes your files were downloaded into `~/Downloads`
 ```mv ~/Downloads/gopro-6x6-sep12-500f.bag $FOLDER```
 
