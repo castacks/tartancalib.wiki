@@ -1,4 +1,4 @@
-This is a step-by-step example of how we calibrated our GoPro Hero 8 using TartanCalib to obtain the results shown in our [paper](https://arxiv.org/abs/2210.02511).
+This is a step-by-step example of how we calibrated a single camera (in this case, a GoPro Hero 8) using TartanCalib to obtain the results shown in our [paper](https://arxiv.org/abs/2210.02511).
 
 ## Setup
 Follow setup [instructions](https://github.com/castacks/tartancalib/wiki/Installation-Instructions#docker-preferred) to clone and setup TartanCalib within Docker (preferred).
